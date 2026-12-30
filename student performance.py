@@ -93,6 +93,31 @@ df.to_csv('ultimate_student_productivity_dataset_5000.csv', index=False)
 
 print(f" Dataset Successfully Created & Loaded! Shape: {df.shape}")
 
+# 2.5 Initial Data Inspection (EDA Basics)
+print("\n--- First 5 Rows: df.head() ---")
+print(df.head())
+
+print("\n--- Last 5 Rows: df.tail() ---")
+print(df.tail())
+
+print("\n--- Dataset Shape: df.shape ---")
+print(df.shape)
+
+print("\n--- Column Names: df.columns ---")
+print(df.columns.tolist())
+
+print("\n--- Dataset Info: df.info() ---")
+df.info()
+
+print("\n--- Statistical Summary: df.describe() ---")
+print(df.describe())
+
+print("\n--- Missing Values Count: df.isnull().sum() ---")
+print(df.isnull().sum())
+
+print("\n--- Duplicate Rows Count: df.duplicated().sum() ---")
+print(df.duplicated().sum())
+
 # 3 & 4. Data Quality Audit & Data Cleaning
 df_clean = df.copy()
 
