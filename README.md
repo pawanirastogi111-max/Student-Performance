@@ -118,9 +118,7 @@ Open [`Student_Performance_Analysis.ipynb`](Student_Performance_Analysis.ipynb) 
 
 ---
 
-## Team
-- **Shreyansh Tiwari** (Team Leader)
-- **Aditya Singh**
+## Author
 - **Pawni Rastogi**
 
 **Department of Computer Science and Engineering (AI-ML)**  

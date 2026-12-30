@@ -639,4 +639,4 @@ with tab3:
     4. **Circadian Sleep Deficit**: Deficit parameters directly suppress the Focus Index and feed burnout levels, creating a double-penalty effect on final grades.
     """)
     st.markdown("---")
-    st.caption("Developed with ❤️ as a Streamlit Student Performance Optimizer application.")
+    st.caption("Developed with ❤️ by Pawni Rastogi | Student Academic Diagnostics & Planner")
