@@ -75,9 +75,7 @@ Model compression via `joblib` + gzip reduced the Random Forest artifact to **`m
 ```text
 Student-Performance/
 ├── Student_Performance_Analysis.ipynb   # Full EDA & ML Jupyter Notebook (df.head, info, describe, models)
-├── student performance.py               # Standalone Python training & EDA script
 ├── app.py                               # Streamlit ML Dashboard (loads real Random Forest model)
-├── compress.py                          # Gzip compression script for the trained model
 ├── model_compressed.pkl.gz              # Compressed Random Forest model
 ├── scaler.pkl                           # Fitted StandardScaler object
 ├── ultimate_student_productivity_dataset_5000.csv  # 5,000-record dataset
@@ -109,10 +107,8 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-### 3. Re-run Training & EDA Script (Optional)
-```bash
-python "student performance.py"
-```
+### 3. Explore / Re-run the ML Notebook (Optional)
+Open [`Student_Performance_Analysis.ipynb`](Student_Performance_Analysis.ipynb) in Jupyter Notebook or Google Colab.
 
 ### 4. Deploy on Streamlit Community Cloud
 1. Go to https://share.streamlit.io
